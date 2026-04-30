@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DU COUP WHITE SKIN HUH</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lateef:wght@400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom, #f5e6c8, #d4a574);
+            background-image:
+                url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'),
+                url('https://www.transparenttextures.com/patterns/sandpaper.png');
+            background-size: cover, auto;
+            background-position: center, center;
+            background-attachment: fixed;
+            font-family: 'Lateef', serif;
+            color: #8B4513;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Desert elements */
+        body::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 30%;
+            background: linear-gradient(to top, rgba(210, 180, 140, 0.8), transparent);
+            z-index: 1;
+        }
+
+        /* Multiple camels */
+        .camel {
+            position: absolute;
+            bottom: 10%;
+            width: 120px;
+            height: 80px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.8;
+            z-index: 2;
+            animation: walk 15s linear infinite;
+        }
+
+        .camel:nth-child(1) {
+            right: 15%;
+            background-image: url('https://cdn-icons-png.flaticon.com/512/3053/3053851.png');
+            animation-delay: 0s;
+        }
+
+        .camel:nth-child(2) {
+            right: 35%;
+            background-image: url('https://cdn-icons-png.flaticon.com/512/3053/3053851.png');
+            transform: scaleX(-1);
+            animation-delay: 3s;
+        }
+
+        @keyframes walk {
+            0%, 100% { transform: translateX(0) scaleX(1); }
+            50% { transform: translateX(30px) scaleX(1); }
+        }
+
+        /* Palm trees */
+        .palm-tree {
+            position: absolute;
+            bottom: 15%;
+            width: 60px;
+            height: 120px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0.9;
+            z-index: 2;
+        }
+
+        .palm-tree:nth-child(1) {
+            left: 10%;
+            background-image: url('https://cdn-icons-png.flaticon.com/512/3053/3053848.png');
+        }
+
+        .palm-tree:nth-child(2) {
+            left: 25%;
+            background-image: url('https://cdn-icons-png.flaticon.com/512/3053/3053848.png');
+            transform: scale(0.8);
+        }
+
+        /* Sand dunes effect */
+        .dunes {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 20%;
+            background: repeating-linear-gradient(
+                45deg,
+                rgba(210, 180, 140, 0.3),
+                rgba(210, 180, 140, 0.3) 10px,
+                rgba(188, 143, 143, 0.2) 10px,
+                rgba(188, 143, 143, 0.2) 20px
+            );
+            z-index: 1;
+        }
+
+        /* Arabic pattern overlay */
+        body::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://www.transparenttextures.com/patterns/arabesque.png');
+            opacity: 0.1;
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            background-color: rgba(255, 250, 240, 0.85);
+            padding: 2.5rem;
+            border-radius: 10px;
+            border: 3px solid #8B4513;
+            box-shadow: 0 0 20px rgba(139, 69, 19, 0.4);
+            max-width: 80%;
+        }
+
+        h1 {
+            font-size: 4.5rem;
+            margin: 0;
+            letter-spacing: 2px;
+            color: #8B4513;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .arabic-text {
+            font-size: 1.8rem;
+            margin-top: 1rem;
+            color: #CD853F;
+            font-family: 'Scheherazade New', serif;
+            font-weight: 500;
+        }
+
+        /* Sun effect */
+        .sun {
+            position: absolute;
+            top: 10%;
+            right: 10%;
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, #FFD700, #FFA500);
+            border-radius: 50%;
+            box-shadow: 0 0 50px #FFD700;
+            z-index: 1;
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            .arabic-text {
+                font-size: 1.2rem;
+            }
+            .camel, .palm-tree {
+                width: 60px !important;
+                height: 40px !important;
+            }
+            .sun {
+                width: 50px;
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="dunes"></div>
+    <div class="sun"></div>
+
+    <div class="camel"></div>
+    <div class="camel"></div>
+
+    <div class="palm-tree"></div>
+    <div class="palm-tree"></div>
+
+    <div class="container">
+        <h1>DU COUP WHITE SKIN HUH</h1>
+        <div class="arabic-text">هل جلد أبيض؟</div>
+    </div>
+</body>
+</html>
